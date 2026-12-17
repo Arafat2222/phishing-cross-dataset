@@ -1,0 +1,71 @@
+id,feature,group,input,alignment,CompPhish: re-extracted = released (share of pages with HTML)
+F1,brand_subdomain,brand,URL,recomputed for both datasets (constant 0 in the CompPhish release),
+F2,brand_substring_domain,brand,URL,same code on the raw URL,1.0
+F3,brand_typo_dom,brand,URL,same code on the raw URL,1.0
+F4,fake_tld,brand,URL,same code on the raw URL,1.0
+F5,brand_in_path_query,brand,URL,same code on the raw URL,1.0
+F6,dots_path,URL,URL,same code on the raw URL,1.0
+F7,url_more_than_mean,URL,URL,threshold = mean URL/domain length of the 2021 training phishing pages (refit inside each CV fold),
+F8,domain_more_than_mean,URL,URL,threshold = mean URL/domain length of the 2021 training phishing pages (refit inside each CV fold),
+F9,gibberish,URL,URL,same code on the raw URL,1.0
+F10,domain_length,URL,URL,same code on the raw URL,1.0
+F11,url_length,URL,URL,same code on the raw URL,1.0
+F12,url_contains_ip,URL,URL,same code on the raw URL,1.0
+F13,presence_of_url_shortner,URL,URL,same code on the raw URL,1.0
+F14,special_characters_count,URL,URL,same code on the raw URL,1.0
+F15,no_of_at,URL,URL,same code on the raw URL,1.0
+F16,no_of_comma,URL,URL,same code on the raw URL,1.0
+F17,no_of_dollar,URL,URL,same code on the raw URL,1.0
+F18,no_of_semicolon,URL,URL,same code on the raw URL,1.0
+F19,no_of_space,URL,URL,same code on the raw URL,1.0
+F20,no_of_ampersand,URL,URL,same code on the raw URL,1.0
+F21,no_of_dots,URL,URL,same code on the raw URL,1.0
+F22,no_of_equal,URL,URL,same code on the raw URL,1.0
+F23,no_of_percent,URL,URL,same code on the raw URL,1.0
+F24,no_of_underscore,URL,URL,same code on the raw URL,1.0
+F25,no_of_hyphen,URL,URL,same code on the raw URL,1.0
+F26,no_of_questionmark,URL,URL,same code on the raw URL,1.0
+F27,no_of_colon,URL,URL,same code on the raw URL,1.0
+F28,no_of_slashes_inpath,URL,URL,same code on the raw URL,1.0
+F29,has_asterisk,URL,URL,same code on the raw URL,1.0
+F30,has_or,URL,URL,same code on the raw URL,1.0
+F31,has_embedded_url,URL,URL,same code on the raw URL,1.0
+F32,uses_https,URL,URL,same code on the raw URL,1.0
+F33,num_query_params,URL,URL,same code on the raw URL,1.0
+F34,numeric_proportion,URL,URL,same code on the raw URL,1.0
+F35,url_entropy,URL,URL,same code on the raw URL,1.0
+F36,hostname_digit_ratio,URL,URL,same code on the raw URL,0.995
+F37,has_redirections,URL,URL,same code on the raw URL,1.0
+F38,has_punycode,URL,URL,same code on the raw URL,1.0
+F39,count_www,URL,URL,same code on the raw URL,1.0
+F40,count_com,URL,URL,same code on the raw URL,1.0
+F41,url_has_high_risk_extension,URL,URL,same code on the raw URL,1.0
+F42,has_explicit_port,URL,URL,same code on the raw URL,1.0
+F43,total_words_url,URL,URL,same code on the raw URL,1.0
+F44,average_length_of_words,URL,URL,same code on the raw URL,1.0
+F45,longest_word_length,URL,URL,same code on the raw URL,1.0
+F46,shortest_word_length,URL,URL,same code on the raw URL,1.0
+F47,presence_of_free_hosting,URL,URL,same code on the raw URL,1.0
+F48,no_of_forms,HTML content,HTML,same code on raw HTML,0.973
+F49,no_of_Images,HTML content,HTML,same code on raw HTML,0.961
+F50,no_of_hyperlinks,HTML content,HTML,same code on raw HTML,0.954
+F51,no_of_external_links,HTML content,HTML + URL,same code on raw HTML; compares page content with the URL host,0.951
+F52,no_of_internal_links,HTML content,HTML + URL,same code on raw HTML; compares page content with the URL host,0.951
+F53,no_of_null_links,HTML content,HTML,same code on raw HTML,0.973
+F54,no_of_selfreference_links,HTML content,HTML,same code on raw HTML,0.981
+F55,no_of_empty_links,HTML content,HTML,same code on raw HTML,0.983
+F56,EmptyToExternalLinksRatio,HTML content,HTML,same code on raw HTML,0.98
+F57,Risky_extensions_In_Html,HTML content,HTML,same code on raw HTML,0.999
+F58,presence_of_shorten_url_html,HTML content,HTML,same code on raw HTML,0.996
+F59,hidden_elements_html,HTML content,HTML,same code on raw HTML,0.973
+F60,Script_loaded_from_ext_domain,HTML content,HTML + URL,same code on raw HTML; compares page content with the URL host,0.968
+F61,suspicious_inline_js,HTML content,HTML,same code on raw HTML,0.965
+F62,is_footer_mismatch,HTML content,HTML + URL,same code on raw HTML; compares page content with the URL host,0.989
+F63,is_header_mismatch,HTML content,HTML + URL,same code on raw HTML; compares page content with the URL host,0.985
+F64,is_copyright_mismatch,HTML content,HTML + URL,same code on raw HTML; compares page content with the URL host,0.969
+F65,is_socials_mismatch,HTML content,HTML + URL,same code on raw HTML; compares page content with the URL host,0.999
+F66,is_favicon_mismatch,HTML content,HTML + URL,same code on raw HTML; compares page content with the URL host,0.988
+F67,has_missing_title,HTML content,HTML,same code on raw HTML,0.996
+F68,title_mismatch_with_domain,HTML content,HTML + URL,same code on raw HTML; compares page content with the URL host,0.975
+F69,has_inline_event_handlers,HTML content,HTML,same code on raw HTML,0.99
+F70,form_action_external,HTML content,HTML + URL,same code on raw HTML; compares page content with the URL host,0.994

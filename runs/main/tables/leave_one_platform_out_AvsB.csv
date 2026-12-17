@@ -1,0 +1,10 @@
+held-out platform,model,A: list as published,B: platform removed from list,Δ (B − A)
+github.io,Average (LGBM+URL+HTML),0.9966329966329966,0.9966329966329966,0.0
+github.io,Gated hybrid,0.9966329966329966,0.9932659932659933,-0.0033670033670033517
+github.io,LightGBM (70 feat.),1.0,0.9831649831649831,-0.01683501683501687
+vercel.app,Average (LGBM+URL+HTML),1.0,1.0,0.0
+vercel.app,Gated hybrid,1.0,1.0,0.0
+vercel.app,LightGBM (70 feat.),1.0,0.9987980769230769,-0.0012019230769231282
+weebly.com,Average (LGBM+URL+HTML),1.0,0.9583333333333334,-0.04166666666666663
+weebly.com,Gated hybrid,1.0,0.8065476190476191,-0.19345238095238093
+weebly.com,LightGBM (70 feat.),1.0,0.9345238095238095,-0.06547619047619047

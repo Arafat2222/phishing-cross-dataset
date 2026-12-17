@@ -1,0 +1,12 @@
+{
+ "n_external": 10000,
+ "per_class": {
+  "0": 5000,
+  "1": 5000
+ },
+ "reference_model": "stack_tab+url+html",
+ "domain_dedup": true,
+ "seed": 42,
+ "n_boot": 1000,
+ "device": "cuda"
+}

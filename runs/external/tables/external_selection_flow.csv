@@ -1,0 +1,7 @@
+step,pages,phishing,legitimate
+index.sql rows,80000,30000,50000
+with an HTML file,80000,30000,50000
+http(s) URL,80000,30000,50000
+URL occurs once,79714,29989,49725
+URL not in CompPhish,79361,29988,49373
+registered domain not in CompPhish,61760,26217,35543

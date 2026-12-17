@@ -1,0 +1,97 @@
+held-out platform,on free-hosting list,n_phish,setting,model,recall
+vercel.app,True,832,A: list as published,LightGBM (70 feat.),1.0
+vercel.app,True,832,A: list as published,URL TF-IDF+LR,0.9963942307692307
+vercel.app,True,832,A: list as published,HTML TF-IDF+LR,0.7139423076923077
+vercel.app,True,832,A: list as published,URL char-CNN,1.0
+vercel.app,True,832,A: list as published,Gated hybrid,1.0
+vercel.app,True,832,A: list as published,Average (LGBM+URL+HTML),1.0
+vercel.app,True,832,B: platform removed from list,URL TF-IDF+LR,0.9963942307692307
+vercel.app,True,832,B: platform removed from list,HTML TF-IDF+LR,0.7139423076923077
+vercel.app,True,832,B: platform removed from list,URL char-CNN,1.0
+vercel.app,True,832,B: platform removed from list,LightGBM (70 feat.),0.9987980769230769
+vercel.app,True,832,B: platform removed from list,Gated hybrid,1.0
+vercel.app,True,832,B: platform removed from list,Average (LGBM+URL+HTML),1.0
+webflow.io,False,514,A: list as published,LightGBM (70 feat.),1.0
+webflow.io,False,514,A: list as published,URL TF-IDF+LR,1.0
+webflow.io,False,514,A: list as published,HTML TF-IDF+LR,0.8190661478599222
+webflow.io,False,514,A: list as published,URL char-CNN,0.9980544747081712
+webflow.io,False,514,A: list as published,Gated hybrid,0.9980544747081712
+webflow.io,False,514,A: list as published,Average (LGBM+URL+HTML),1.0
+webflow.io,False,514,B: platform removed from list,LightGBM (70 feat.),1.0
+webflow.io,False,514,B: platform removed from list,URL TF-IDF+LR,1.0
+webflow.io,False,514,B: platform removed from list,HTML TF-IDF+LR,0.8190661478599222
+webflow.io,False,514,B: platform removed from list,URL char-CNN,0.9980544747081712
+webflow.io,False,514,B: platform removed from list,Gated hybrid,0.9980544747081712
+webflow.io,False,514,B: platform removed from list,Average (LGBM+URL+HTML),1.0
+weebly.com,True,336,A: list as published,LightGBM (70 feat.),1.0
+weebly.com,True,336,A: list as published,URL TF-IDF+LR,0.7380952380952381
+weebly.com,True,336,A: list as published,HTML TF-IDF+LR,0.9434523809523809
+weebly.com,True,336,A: list as published,URL char-CNN,0.7589285714285714
+weebly.com,True,336,A: list as published,Gated hybrid,1.0
+weebly.com,True,336,A: list as published,Average (LGBM+URL+HTML),1.0
+weebly.com,True,336,B: platform removed from list,URL TF-IDF+LR,0.7380952380952381
+weebly.com,True,336,B: platform removed from list,HTML TF-IDF+LR,0.9434523809523809
+weebly.com,True,336,B: platform removed from list,URL char-CNN,0.7589285714285714
+weebly.com,True,336,B: platform removed from list,LightGBM (70 feat.),0.9345238095238095
+weebly.com,True,336,B: platform removed from list,Gated hybrid,0.8065476190476191
+weebly.com,True,336,B: platform removed from list,Average (LGBM+URL+HTML),0.9583333333333334
+github.io,True,297,A: list as published,LightGBM (70 feat.),1.0
+github.io,True,297,A: list as published,URL TF-IDF+LR,0.9797979797979798
+github.io,True,297,A: list as published,HTML TF-IDF+LR,0.9595959595959596
+github.io,True,297,A: list as published,URL char-CNN,0.98989898989899
+github.io,True,297,A: list as published,Gated hybrid,0.9966329966329966
+github.io,True,297,A: list as published,Average (LGBM+URL+HTML),0.9966329966329966
+github.io,True,297,B: platform removed from list,URL TF-IDF+LR,0.9797979797979798
+github.io,True,297,B: platform removed from list,HTML TF-IDF+LR,0.9595959595959596
+github.io,True,297,B: platform removed from list,URL char-CNN,0.98989898989899
+github.io,True,297,B: platform removed from list,LightGBM (70 feat.),0.9831649831649831
+github.io,True,297,B: platform removed from list,Gated hybrid,0.9932659932659933
+github.io,True,297,B: platform removed from list,Average (LGBM+URL+HTML),0.9966329966329966
+dweb.link,False,240,A: list as published,LightGBM (70 feat.),1.0
+dweb.link,False,240,A: list as published,URL TF-IDF+LR,1.0
+dweb.link,False,240,A: list as published,HTML TF-IDF+LR,0.9958333333333333
+dweb.link,False,240,A: list as published,URL char-CNN,1.0
+dweb.link,False,240,A: list as published,Gated hybrid,1.0
+dweb.link,False,240,A: list as published,Average (LGBM+URL+HTML),1.0
+dweb.link,False,240,B: platform removed from list,LightGBM (70 feat.),1.0
+dweb.link,False,240,B: platform removed from list,URL TF-IDF+LR,1.0
+dweb.link,False,240,B: platform removed from list,HTML TF-IDF+LR,0.9958333333333333
+dweb.link,False,240,B: platform removed from list,URL char-CNN,1.0
+dweb.link,False,240,B: platform removed from list,Gated hybrid,1.0
+dweb.link,False,240,B: platform removed from list,Average (LGBM+URL+HTML),1.0
+r2.dev,False,237,A: list as published,LightGBM (70 feat.),1.0
+r2.dev,False,237,A: list as published,URL TF-IDF+LR,1.0
+r2.dev,False,237,A: list as published,HTML TF-IDF+LR,0.9873417721518988
+r2.dev,False,237,A: list as published,URL char-CNN,1.0
+r2.dev,False,237,A: list as published,Gated hybrid,1.0
+r2.dev,False,237,A: list as published,Average (LGBM+URL+HTML),1.0
+r2.dev,False,237,B: platform removed from list,LightGBM (70 feat.),1.0
+r2.dev,False,237,B: platform removed from list,URL TF-IDF+LR,1.0
+r2.dev,False,237,B: platform removed from list,HTML TF-IDF+LR,0.9873417721518988
+r2.dev,False,237,B: platform removed from list,URL char-CNN,1.0
+r2.dev,False,237,B: platform removed from list,Gated hybrid,1.0
+r2.dev,False,237,B: platform removed from list,Average (LGBM+URL+HTML),1.0
+google.com,False,173,A: list as published,LightGBM (70 feat.),1.0
+google.com,False,173,A: list as published,URL TF-IDF+LR,0.976878612716763
+google.com,False,173,A: list as published,HTML TF-IDF+LR,0.3468208092485549
+google.com,False,173,A: list as published,URL char-CNN,0.9884393063583815
+google.com,False,173,A: list as published,Gated hybrid,0.9884393063583815
+google.com,False,173,A: list as published,Average (LGBM+URL+HTML),1.0
+google.com,False,173,B: platform removed from list,LightGBM (70 feat.),1.0
+google.com,False,173,B: platform removed from list,URL TF-IDF+LR,0.976878612716763
+google.com,False,173,B: platform removed from list,HTML TF-IDF+LR,0.3468208092485549
+google.com,False,173,B: platform removed from list,URL char-CNN,0.9884393063583815
+google.com,False,173,B: platform removed from list,Gated hybrid,0.9884393063583815
+google.com,False,173,B: platform removed from list,Average (LGBM+URL+HTML),1.0
+campaign-archive.com,False,172,A: list as published,LightGBM (70 feat.),0.9593023255813954
+campaign-archive.com,False,172,A: list as published,URL TF-IDF+LR,1.0
+campaign-archive.com,False,172,A: list as published,HTML TF-IDF+LR,0.9593023255813954
+campaign-archive.com,False,172,A: list as published,URL char-CNN,1.0
+campaign-archive.com,False,172,A: list as published,Gated hybrid,0.06395348837209303
+campaign-archive.com,False,172,A: list as published,Average (LGBM+URL+HTML),0.9651162790697675
+campaign-archive.com,False,172,B: platform removed from list,LightGBM (70 feat.),0.9593023255813954
+campaign-archive.com,False,172,B: platform removed from list,URL TF-IDF+LR,1.0
+campaign-archive.com,False,172,B: platform removed from list,HTML TF-IDF+LR,0.9593023255813954
+campaign-archive.com,False,172,B: platform removed from list,URL char-CNN,1.0
+campaign-archive.com,False,172,B: platform removed from list,Gated hybrid,0.06395348837209303
+campaign-archive.com,False,172,B: platform removed from list,Average (LGBM+URL+HTML),0.9651162790697675

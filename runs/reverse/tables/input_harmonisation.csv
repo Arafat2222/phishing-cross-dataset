@@ -1,0 +1,7 @@
+item,CompPhish (test),2021 data (training),alignment
+label,CompPhish label: 1 = phishing,2021 'result': 1 = phishing,"same coding, checked"
+URL string,as released,as in index.sql (SQL quotes unescaped),no normalisation on either side
+HTML text,All_HTML/<serial>.txt,<file>.html,both decoded as UTF-8 (invalid bytes replaced)
+title / visible text / tag sequence,"parse_html(): first 400 KB, lxml, scripts/styles removed",same function,identical
+html_available,1 if CompPhish ships an HTML file,1 if the HTML file is not empty,all 2021 training pages have HTML
+duplicates / overlap,duplicate URLs dropped,repeated URLs dropped; URLs and registered domains seen in CompPhish dropped,no URL or registered domain occurs in both training and test data

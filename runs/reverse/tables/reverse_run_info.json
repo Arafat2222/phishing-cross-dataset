@@ -1,0 +1,9 @@
+{
+ "n_train": 20000,
+ "n_test": 15351,
+ "seed": 42,
+ "folds": 5,
+ "cp_features": "reextract",
+ "domain_dedup": true,
+ "minutes": 135.1
+}
