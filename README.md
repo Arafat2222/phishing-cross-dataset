@@ -97,34 +97,7 @@ DATA_DIR=../data python extra_analyses.py    # rebuilds runs/extra (needs data/C
 Environment variables (see `analysis/paths.py`): `RUNS_DIR` (default `runs/`), `DATA_DIR` (default `data/`),
 `OUT_DIR` (default `outputs/`).
 
----
 
-## Where the numbers in the paper come from
-
-| Paper | Source in `runs/` |
-|---|---|
-| Table 5: all models in the four settings | `main/results_test.csv`, `reverse/tables/in_domain_2021_oof.csv`, `external/tables/external_results.csv`, `reverse/tables/reverse_results.csv` (joined by `build_cross.py`) |
-| Table 6: A→A test results | `main/tables/paper_main_table.csv`, `test_bootstrap_ci.csv`, `cv_mean_std.csv` |
-| Table 7: cross-dataset paired tests | `external/tables/external_paired_vs_ref.csv`, `reverse/tables/reverse_paired_vs_ref.csv` |
-| Table S1: selection of dataset B pages | `reverse/tables/train2021_selection_flow.csv`, `external/tables/external_selection_flow.csv` |
-| Table S2: harmonisation checks | `reverse/tables/feature_harmonisation.csv`, `input_harmonisation.csv`, `compphish_reextract_vs_released.csv`; `external/tables/check_extractor_agreement.csv`, `check_reproduce_compphish_test.csv` |
-| Table S3: audit of dataset A | audit section of notebook 01 |
-| Table S4: model settings | model section of the notebooks; `main/tables/best_lightgbm_params.json` |
-| Table S5: technique shares | `reverse/tables/drift_phishing_techniques.csv` (all 70 features: `drift_all_features.csv`) |
-| Tables S6, S7: A→A full results and paired tests | `main/tables/paper_main_table.csv`, `test_bootstrap_ci.csv`, `significance_vs_best.csv` |
-| Table S8: hybrid variants and seeds | `main/tables/hybrid_ablation.csv`, `seed_variance.csv` |
-| Tables S9-S11: full B→B, A→B, B→A results | `reverse/tables/in_domain_2021_oof.csv`, `external/tables/external_results.csv`, `reverse/tables/reverse_results.csv` |
-| Table S12: generalisation inside A | `main/tables/leave_one_platform_out.csv`, `pseudo_temporal.csv` |
-| Table S13: test subsets of A | `main/tables/subset_evaluation.csv` |
-| Table S14: operating points and cost | `main/tables/operating_points.csv`, `prevalence_precision.csv`, `calibration.csv`, `latency_and_training_cost.csv` |
-| Friedman and Nemenyi test | `main/tables/friedman_nemenyi.csv`, `extra/mean_rank.csv`, `extra/fold_f1.csv` |
-| Errors by URL form and attack group | `external/tables/external_by_url_type.csv`, `reverse/tables/reverse_by_attack_type.csv`, `main/results_by_attack_type.csv` |
-| Robustness to page edits | `main/results_robustness.csv` |
-| Gate weights of the hybrid | `main/tables/hybrid_gates_by_group.csv` |
-| Error diversity of the best stack | `extra/diversity.csv`, `extra/phi.csv` |
-| Threshold transfer | `external/tables/external_results.csv` (last column), `reverse/tables/reverse_results.csv` |
-
----
 
 ## Models
 
