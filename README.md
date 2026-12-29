@@ -134,8 +134,7 @@ fitted inside each training fold only.
 * **Tests.** Exact McNemar test and paired bootstrap of the ROC-AUC difference against the reference stack;
   Friedman test with the Nemenyi critical difference over the five CV folds; Benjamini-Hochberg-corrected
   two-sample Kolmogorov-Smirnov tests for feature drift; Wilson intervals for technique shares.
-* **Deployment measures.** TPR at fixed FPR, threshold transfer between datasets, precision at a phishing
-  prevalence of 1% and 10%, Brier score and expected calibration error, latency per page.
+
 
 ---
 
